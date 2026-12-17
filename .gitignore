@@ -1,6 +1,19 @@
+# Dependências
 node_modules
+
+# Next.js
 .next
+out
+
+# Variáveis de ambiente
 .env
-.env.local
+.env.*
+!.env.example
+
+# Banco de dados
 prisma/dev.db
 prisma/dev.db-journal
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
