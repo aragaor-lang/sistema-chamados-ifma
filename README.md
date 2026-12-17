@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistema de Gerenciamento de Chamados — IFMA
 
 Projeto acadêmico de um sistema web para abertura e acompanhamento de chamados de suporte técnico.
@@ -131,3 +132,6 @@ Se quiser começar do zero, pare o servidor, apague `prisma/dev.db` e execute no
 - Mostre que o papel do usuário é consultado no servidor antes de permitir operações.
 - Mostre a persistência: crie um chamado, atualize a página e confirme que ele continua salvo.
 - Não apresente as contas de demonstração como contas reais.
+=======
+# sistema-chamados-ifma
+>>>>>>> c339d5daf488ae0383d2f22bdf405ba704cdd788
